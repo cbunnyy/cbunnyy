@@ -20,9 +20,8 @@ what am I doing here?
 
 things I've made (and survived)
 
-- 🌌 UniverseExplorer — because the universe is too interesting to ignore.
 - 📚 BookNest — for people who judge books by their covers and descriptions.
-- 🎯 GoalSpace — attempting to get my life together, digitally.
+- 🎯 StudySpace — attempting to get my life together, digitally.
 
 currently loading...
 
