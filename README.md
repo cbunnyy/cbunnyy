@@ -1,28 +1,46 @@
-![banner](banner.png)
-## Hi, I'm Garima
+hi 👋, i'm Garima Agarwal 🎀
 
-Learning to code and building in public.
+currently pretending my code knows what it's doing.
 
-### About Me
-Currently focused on building strong fundamentals in programming and web development. I believe in learning by doing and documenting the journey.
+I'm from Earth 🌍
 
-### What I'm Learning
-- **Python** - Core concepts, problem solving
-- **HTML / CSS** - Structuring and styling web pages
-- **Git & GitHub** - Version control and collaboration
+It's me, Garima. You probably don't know me, and I probably don't know what I'm doing half the time either. But here I am, writing code, breaking things, fixing them (sometimes), and calling it progress.
 
-### Current Focus
-- Strengthening Python logic through practice
-- Building responsive layouts with HTML/CSS
-- Learning to write clean, readable code
+Welcome to my little corner of GitHub.
 
-### Goals
-- Build and deploy my first few projects
-- Contribute to open source
-- Grow as a developer, one commit at a time
+---
 
-### Connect
-- GitHub: @cbunnyy
+what am I doing here?
+
+- 🐍 Teaching Python to make sense to me.
+- 💻 Building websites because why not?
+- 🌌 Getting distracted by space, physics and everything beyond Earth.
+- 🧠 Collecting ideas faster than I can build them.
+- ✨ Trying to turn random thoughts into actual projects.
+
+things I've made (and survived)
+
+- 🌌 UniverseExplorer — because the universe is too interesting to ignore.
+- 📚 BookNest — for people who judge books by their covers and descriptions.
+- 🎯 GoalSpace — attempting to get my life together, digitally.
+
+currently loading...
+
+"curiosity.exe" ████████░░ 80%
+
+"coding_skills.exe" ▰▰▰▱▱ still loading...
+
+"life.exe" error 404
+
+---
+
+a little warning
+
+I might start with a small idea and end up building something completely different.
+
+Anyway, thanks for visiting. Don't forget to star something if you like it ⭐
+
+end of transmission. 📡
 
 <!--
 **cbunnyy/cbunnyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
